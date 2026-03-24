@@ -1,49 +1,63 @@
-# 🚀 Markeasy: Conectando Talentos de Marketing Digital
+# Markeasy
 
-O Markeasy é uma plataforma que visa simplificar o processo de contratação e conexão entre empresas e profissionais de marketing digital freelance. Nosso foco é oferecer segurança, transparência e agilidade para transformar ideias em resultados concretos.
+Markeasy is a web platform marketplace to connect companies with digital marketing freelance professionals. This repository contains the frontend version of the project, developed with modern technologies for a responsive and interactive user experience.
 
-----
+## 📋 Features
 
-## 💡 Premissa e Visão do Projeto
+- **Main Pages**: Home, How It Works, Why Choose, Contact
+- **Scroll Animations**: Elements appear smoothly when scrolling the page, with staggered delays
+- **Responsive Design**: Adaptive layout for desktop, tablet, and mobile using Tailwind CSS
+- **Contact Form**: Interface for sending messages (frontend validation)
+- **Floating WhatsApp Button**: Direct link for contact via WhatsApp
+- **Smooth Navigation**: Automatic scrolling between sections
 
-Vivemos na era digital, onde a demanda por especialistas em marketing é constante. O projeto Markeasy nasceu da necessidade de criar um marketplace focado exclusivamente na área de Marketing Digital, garantindo que clientes encontrem talentos verificados e que freelancers tenham um ambiente seguro para oferecer seus serviços, com pagamentos garantidos e foco na qualidade.
+## 🛠️ Technologies Used
 
-### O Site É:
+- **HTML5**: Semantic structure of the pages
+- **CSS3**:
+  - Tailwind CSS for layout utilities and responsiveness
+  - Custom CSS in modular files (base.css, animations.css, components.css)
+- **JavaScript**: IntersectionObserver for scroll animations
+- **Google Fonts**: Poppins typography
 
-* **Marketplace de Talentos:** Um ponto de encontro digital para empresas e freelancers de marketing.
-* **Seguro e Transparente:** Focado na proteção das transações e na clareza das informações.
-* **Responsivo e Moderno:** Desenvolvido com uma interface limpa, moderna e totalmente adaptável a qualquer dispositivo.
+## 📁 Project Structure
 
----
+```
+markeasy-project/
+├── frontend/
+│   ├── pages/
+│   │   ├── index.html      # Home page
+│   │   ├── how.html        # How it works
+│   │   ├── why.html        # Why choose
+│   │   └── contact.html    # Contact
+│   ├── css/
+│   │   ├── base.css        # Reset, typography, scroll
+│   │   ├── animations.css  # Entry animations and hover
+│   │   └── components.css  # Button, card, etc. styles
+│   └── assets/
+│       ├── app.js          # Animation script
+│       └── images/         # Site images
+└── README.md
+```
 
-## 🛠️ Tecnologias e Ferramentas Utilizadas
+## 🚀 How to Run
 
-O projeto Markeasy foi construído com foco em performance, agilidade no desenvolvimento e manutenção de código limpo.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/markeasy-project.git
+   cd markeasy-project
+   ```
 
-| **Estrutura** | HTML5 | Base de todas as páginas e conteúdo semântico. |
-| **Estilização** | **Tailwind CSS** | Framework CSS "utility-first" para design rápido, responsivo e customizável. |
-| **Animações** | **CSS3 (`@keyframes`)** | Implementação de efeitos de transição e animações "fade-in-up" para seções. |
-| **Lógica/Interatividade** | JavaScript (Puro) | Scripts de utilidade, como rolagem suave (`scroll-smooth`) e controle de animações. |
+2. Open the HTML files in the browser:
+   - Navigate to `frontend/pages/`
+   - Open `index.html` in a web browser
+   - For development, use an extension like Live Server in VS Code
 
----
+## 🔄 Next Steps
 
-## ✨ Principais Funcionalidades
+The project is under development and the next implementations include:
 
-O site foi desenvolvido para ser intuitivo e altamente interativo, destacando as seguintes funcionalidades essenciais:
-
-* **Responsividade Completa:** Layout totalmente responsivo, garantindo uma visualização perfeita em desktops, tablets e smartphones.
-* **Animações de Entrada (Fade-in-Up):**
-    * As seções e componentes são carregados com um elegante efeito de subida e fade-in (opacidade), proporcionando uma experiência de usuário dinâmica e moderna.
-    * Implementado via CSS (`@keyframes fadeInUp`) e classes de delay (`.animate-delay-100`, `.animate-delay-200`) para um efeito escalonado.
-* **Botão Flutuante de Contato (WhatsApp):**
-    * Um ícone flutuante do WhatsApp permanece visível, permitindo que o usuário inicie uma conversa instantânea clicando no botão, com uma mensagem pré-definida.
-* **Navegação Rápida:**
-    * O menu de navegação é fixo (sticky) e usa a rolagem suave (`scroll-smooth`) para proporcionar transições fluidas entre as seções.
----
-
-
-A organização do projeto é modular e clara, facilitando a localização e manutenção de cada componente.
-
-## ⚙️ Como Executar o Projeto Localmente
-
-Basta clonar este repositório e abrir os arquivos HTML diretamente no seu navegador. Recomenda-se a utilização da extensão **Live Server** para uma visualização em tempo real e correta dos caminhos relativos.
+- **Backend**: REST API
+- **Form Validation**: Both frontend and backend
+- **Database**: Storage of messages and users
+- **User System**: Registration, login
