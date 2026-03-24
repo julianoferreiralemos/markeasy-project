@@ -2,7 +2,7 @@
 
 Markeasy is a web platform marketplace to connect companies with digital marketing freelance professionals. This repository contains the frontend version of the project, developed with modern technologies for a responsive and interactive user experience.
 
-## 📋 Features
+##  Features
 
 - **Main Pages**: Home, How It Works, Why Choose, Contact
 - **Scroll Animations**: Elements appear smoothly when scrolling the page, with staggered delays
@@ -11,7 +11,7 @@ Markeasy is a web platform marketplace to connect companies with digital marketi
 - **Floating WhatsApp Button**: Direct link for contact via WhatsApp
 - **Smooth Navigation**: Automatic scrolling between sections
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5**: Semantic structure of the pages
 - **CSS3**:
@@ -20,7 +20,7 @@ Markeasy is a web platform marketplace to connect companies with digital marketi
 - **JavaScript**: IntersectionObserver for scroll animations
 - **Google Fonts**: Poppins typography
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 markeasy-project/
@@ -40,7 +40,7 @@ markeasy-project/
 └── README.md
 ```
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone the repository:
    ```bash
@@ -53,7 +53,7 @@ markeasy-project/
    - Open `index.html` in a web browser
    - For development, use an extension like Live Server in VS Code
 
-## 🔄 Next Steps
+##  Next Steps
 
 The project is under development and the next implementations include:
 
